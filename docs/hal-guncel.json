@@ -84,8 +84,8 @@
  ],
  "ajan": {
   "surum": "1.3.0",
-  "calisma": "2026-12-09T01:17:55.137Z",
-  "kontrol": "09.12.2026",
+  "calisma": "2026-12-09T22:22:41.811Z",
+  "kontrol": "10.12.2026",
   "tur": "gunluk",
   "kayitSayisi": 22,
   "guncellenen": [
@@ -103,8 +103,8 @@
    "Çanakkale"
   ],
   "kaynakHatalari": [
-   "2026-12-09.json: api: HTTP 500",
-   "2026-12-09-halgov.json: gvFiyatlar tablosu yok — sayfa yapısı değişmiş ya da erişim engellendi"
+   "2026-12-10.json: api: HTTP 500",
+   "2026-12-10-halgov.json: fetch failed"
   ]
  }
 }
