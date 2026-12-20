@@ -84,9 +84,9 @@
  ],
  "ajan": {
   "surum": "1.3.0",
-  "calisma": "2026-12-20T13:14:39.323Z",
+  "calisma": "2026-12-20T19:16:56.938Z",
   "kontrol": "20.12.2026",
-  "tur": "gunluk",
+  "tur": "haftalik",
   "kayitSayisi": 22,
   "guncellenen": [
    "İstanbul",
@@ -103,7 +103,7 @@
    "Çanakkale"
   ],
   "kaynakHatalari": [
-   "2026-12-20.json: api: HTTP 500",
+   "2026-12-20-haftalik.json: api: HTTP 500",
    "2026-12-20-halgov.json: fetch failed"
   ]
  }
